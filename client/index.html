@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Scaler Persona Chat — Talk to the Legends</title>
+  <meta name="description" content="Have real conversations with Scaler's iconic personalities — Anshuman Singh, Abhimanyu Saxena, and Kshitij Mishra. Powered by AI." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Background orbs -->
+  <div class="bg-orb orb-1"></div>
+  <div class="bg-orb orb-2"></div>
+  <div class="bg-orb orb-3"></div>
+
+  <div class="app-container">
+    <!-- Header -->
+    <header class="app-header">
+      <div class="header-left">
+        <div class="scaler-logo">
+          <span class="logo-icon">⚡</span>
+          <span class="logo-text">Scaler<span class="logo-accent">AI</span></span>
+        </div>
+        <p class="header-tagline">Talk to the legends</p>
+      </div>
+      <div class="active-persona-badge" id="activePersonaBadge">
+        <span class="badge-dot"></span>
+        <span id="activePersonaName">Select a persona</span>
+      </div>
+    </header>
+
+    <!-- Persona Switcher -->
+    <nav class="persona-switcher" role="tablist" aria-label="Select Persona">
+      <button
+        class="persona-tab"
+        id="tab-anshuman"
+        data-persona="anshuman"
+        role="tab"
+        aria-selected="false"
+        aria-controls="chat-panel"
+      >
+        <div class="persona-avatar" data-initials="AS"></div>
+        <div class="persona-info">
+          <span class="persona-name">Anshuman Singh</span>
+          <span class="persona-title">Co-founder, Scaler</span>
+        </div>
+      </button>
+
+      <button
+        class="persona-tab"
+        id="tab-abhimanyu"
+        data-persona="abhimanyu"
+        role="tab"
+        aria-selected="false"
+        aria-controls="chat-panel"
+      >
+        <div class="persona-avatar" data-initials="AbS"></div>
+        <div class="persona-info">
+          <span class="persona-name">Abhimanyu Saxena</span>
+          <span class="persona-title">Co-founder, InterviewBit</span>
+        </div>
+      </button>
+
+      <button
+        class="persona-tab"
+        id="tab-kshitij"
+        data-persona="kshitij"
+        role="tab"
+        aria-selected="false"
+        aria-controls="chat-panel"
+      >
+        <div class="persona-avatar" data-initials="KM"></div>
+        <div class="persona-info">
+          <span class="persona-name">Kshitij Mishra</span>
+          <span class="persona-title">Head of Instructors</span>
+        </div>
+      </button>
+    </nav>
+
+    <!-- Chat Panel -->
+    <main class="chat-panel" id="chat-panel" role="main">
+      <!-- Welcome Screen -->
+      <div class="welcome-screen" id="welcomeScreen">
+        <div class="welcome-icon">💬</div>
+        <h1 class="welcome-title">Choose a persona to begin</h1>
+        <p class="welcome-sub">Select one of the Scaler legends above and start asking anything — career advice, DSA tips, startup wisdom, or just a real conversation.</p>
+      </div>
+
+      <!-- Messages Area -->
+      <div class="messages-area" id="messagesArea" style="display:none;">
+        <div class="messages-list" id="messagesList" aria-live="polite" aria-label="Chat messages"></div>
+
+        <!-- Typing Indicator -->
+        <div class="typing-indicator" id="typingIndicator" style="display:none;" aria-label="AI is typing">
+          <div class="typing-avatar" id="typingAvatar"></div>
+          <div class="typing-bubble">
+            <span class="typing-dot"></span>
+            <span class="typing-dot"></span>
+            <span class="typing-dot"></span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Suggestion Chips -->
+      <div class="suggestions-area" id="suggestionsArea" style="display:none;">
+        <p class="suggestions-label">Try asking:</p>
+        <div class="chips-container" id="chipsContainer"></div>
+      </div>
+
+      <!-- Error Banner -->
+      <div class="error-banner" id="errorBanner" style="display:none;" role="alert">
+        <span class="error-icon">⚠️</span>
+        <span id="errorMessage">Something went wrong. Please try again.</span>
+        <button class="error-close" id="errorClose" aria-label="Dismiss error">✕</button>
+      </div>
+
+      <!-- Input Area -->
+      <div class="input-area" id="inputArea" style="display:none;">
+        <div class="input-wrapper">
+          <textarea
+            id="messageInput"
+            class="message-input"
+            placeholder="Ask anything..."
+            rows="1"
+            aria-label="Type your message"
+            maxlength="2000"
+          ></textarea>
+          <button class="send-btn" id="sendBtn" aria-label="Send message" disabled>
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M22 2L11 13" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M22 2L15 22L11 13L2 9L22 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+        </div>
+        <p class="input-hint">Powered by Google Gemini · Conversations reset on persona switch</p>
+      </div>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
