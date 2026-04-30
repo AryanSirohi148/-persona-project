@@ -102,7 +102,6 @@ function switchPersona(persona) {
   typingAvatar.textContent = p.initials;
   typingAvatar.style.background = `linear-gradient(135deg, ${p.color}, ${adjustColor(p.color)})`;
 
-  // Show UI sections
   welcomeScreen.style.display = 'none';
   messagesArea.style.display = 'flex';
   messagesArea.style.flexDirection = 'column';
@@ -206,16 +205,13 @@ async function sendMessage() {
 
   } catch (err) {
     showError(err.message || 'Could not reach the AI. Please check your connection and try again.');
-    // Remove the last user message from history since it failed
     conversationHistory.pop();
   } finally {
     setWaiting(false);
   }
 }
 
-// ========================
 // UI Helpers
-// ========================
 function addMessage(role, content) {
   const p = currentPersona ? PERSONAS[currentPersona] : null;
   const div = document.createElement('div');
@@ -269,7 +265,7 @@ errorClose.addEventListener('click', hideError);
 
 // Small color adjustment for gradient endpoints
 function adjustColor(hex) {
-  // Darken the color slightly for the gradient end
+
   const map = {
     '#8b5cf6': '#6d28d9',
     '#6366f1': '#4338ca',

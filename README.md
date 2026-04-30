@@ -2,8 +2,8 @@
 
 A persona-based AI chatbot that lets you have real conversations with three Scaler/InterviewBit personalities — **Anshuman Singh**, **Kshitij Mishra**, and **Abhimanyu Saxena**. Each persona has a carefully crafted system prompt with few-shot examples, chain-of-thought reasoning, and personality constraints.
 
-> **Live Demo**: [https://your-vercel-deployment.vercel.app](https://your-vercel-deployment.vercel.app)
-> **Backend API**: [https://your-render-backend.onrender.com](https://your-render-backend.onrender.com)
+> **Live Demo**: [https://persona-project-ten.vercel.app/](https://persona-project-ten.vercel.app/)
+> **Backend API**: [https://persona-project-bv9i.onrender.com](https://persona-project-bv9i.onrender.com)
 
 ## Tech Stack
 
@@ -35,8 +35,8 @@ A persona-based AI chatbot that lets you have real conversations with three Scal
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/yourusername/PersonalisedChatbot.git
-cd PersonalisedChatbot
+git clone https://github.com/AryanSirohi148/-persona-project.git
+cd persona-project
 ```
 
 ### 2. Set up the backend
