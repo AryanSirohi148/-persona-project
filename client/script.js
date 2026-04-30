@@ -6,9 +6,9 @@
 // ========================
 // Configuration
 // ========================
-const BACKEND_URL = window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1' 
-  ? 'http://localhost:3000' 
-  : 'https://your-render-backend.onrender.com'; // TODO: Replace with your actual Render URL
+const BACKEND_URL = window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1'
+  ? 'http://localhost:3000'
+  : 'https://persona-project-bv9i.onrender.com';
 
 const PERSONAS = {
   anshuman: {
@@ -56,21 +56,21 @@ let isWaiting = false;
 // ========================
 // DOM References
 // ========================
-const welcomeScreen    = document.getElementById('welcomeScreen');
-const messagesArea     = document.getElementById('messagesArea');
-const messagesList     = document.getElementById('messagesList');
-const typingIndicator  = document.getElementById('typingIndicator');
-const typingAvatar     = document.getElementById('typingAvatar');
-const suggestionsArea  = document.getElementById('suggestionsArea');
-const chipsContainer   = document.getElementById('chipsContainer');
-const inputArea        = document.getElementById('inputArea');
-const messageInput     = document.getElementById('messageInput');
-const sendBtn          = document.getElementById('sendBtn');
-const errorBanner      = document.getElementById('errorBanner');
-const errorMessage     = document.getElementById('errorMessage');
-const errorClose       = document.getElementById('errorClose');
+const welcomeScreen = document.getElementById('welcomeScreen');
+const messagesArea = document.getElementById('messagesArea');
+const messagesList = document.getElementById('messagesList');
+const typingIndicator = document.getElementById('typingIndicator');
+const typingAvatar = document.getElementById('typingAvatar');
+const suggestionsArea = document.getElementById('suggestionsArea');
+const chipsContainer = document.getElementById('chipsContainer');
+const inputArea = document.getElementById('inputArea');
+const messageInput = document.getElementById('messageInput');
+const sendBtn = document.getElementById('sendBtn');
+const errorBanner = document.getElementById('errorBanner');
+const errorMessage = document.getElementById('errorMessage');
+const errorClose = document.getElementById('errorClose');
 const activePersonaBadge = document.getElementById('activePersonaBadge');
-const activePersonaName  = document.getElementById('activePersonaName');
+const activePersonaName = document.getElementById('activePersonaName');
 
 // ========================
 // Persona Switcher
